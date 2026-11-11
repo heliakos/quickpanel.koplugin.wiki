@@ -25,7 +25,7 @@ Bật Airplane mode ngay, chỉ tắt khi đến bước jailbreak cần Wi-Fi.
 Cách nhanh nhất là dùng [Jailbreak Wizard](https://kindlemodding.org/jailbreak-wizard.html): nhập đời máy và firmware, nó sẽ gợi ý phương pháp. Với PW4 firmware 5.18.1.1.1, có 2 lựa chọn:
 
 - **SpiderCat**: hỗ trợ firmware 5.16.3 đến 5.19.5, làm rất đơn giản, chỉ cần mở 1 cuốn sách. Máy chưa đăng ký Amazon vẫn làm được, và nó tự chặn update luôn.
-- **Sanctuary**: hỗ trợ đến 5.18.3, phải chờ quét cổng khoảng 20 phút. Để làm phương án dự phòng.
+- **Sanctuary**: hỗ trợ đến 5.18.3, phải chờ quét cổng khoảng 20 phút. Giữ làm phương án dự phòng.
 
 Mình chọn SpiderCat. Nếu ko hợp máy, nó chỉ hiện `abort:no-firm` rồi dừng, ko làm hỏng gì.
 
