@@ -2,41 +2,41 @@
 
 Kindle Paperwhite 4 của mình dùng được vài năm thì nằm im trong ngăn kéo. Lý do đơn giản: chậm. Mở sách chậm, lật trang chậm, thư viện hơn trăm cuốn thì cuộn mỏi tay. Thêm nữa là reader gốc ko đọc được EPUB, muốn đọc sách ngoài toàn phải gửi qua email cho Amazon convert.
 
-Vừa rồi mình quyết định jailbreak nó để cài [KOReader](https://github.com/koreader/koreader), một reader mã nguồn mở chạy rất ngon trên e-ink. Ở post này mình sẽ chia sẻ lại toàn bộ quá trình, kể cả mấy chỗ mình làm sai để ae đỡ mất công.
+Vừa rồi mình quyết định jailbreak nó để cài [KOReader](https://github.com/koreader/koreader), một reader mã nguồn mở chạy rất ngon trên e-ink. Bài này ghi lại toàn bộ quá trình, kể cả mấy chỗ làm sai để ae đỡ mất công.
 
-> Jailbreak luôn có rủi ro làm hỏng máy. Bạn làm theo bài này là tự chịu trách nhiệm nhé. Các phương pháp jailbreak thay đổi theo từng bản firmware, nên trước khi làm hãy đối chiếu lại với trang [kindlemodding.org](https://kindlemodding.org/jailbreaking/). Bài viết dựa trên thông tin mình kiểm tra vào tháng 11/2026.
+> Jailbreak luôn có rủi ro làm hỏng máy. Bạn làm theo bài này là tự chịu trách nhiệm nhé. Các phương pháp jailbreak thay đổi theo từng bản firmware, nên trước khi làm hãy đối chiếu lại với trang [kindlemodding.org](https://kindlemodding.org/jailbreaking/). Thông tin trong bài được kiểm tra vào tháng 11/2026.
 
-### Máy của mình
+### Máy dùng trong bài
 
 - Kindle Paperwhite 4 (10th gen, 2018)
-- Firmware 5.18.1.1.1 (máy tự update lúc mình lỡ bật Wi-Fi để nhận sách :v)
+- Firmware 5.18.1.1.1 (máy tự update lúc lỡ bật Wi-Fi để nhận sách :v)
 - Windows 11 + WSL để làm các bước trên máy tính
 
 Để xem firmware: **Settings => Device options => Device info**. Ghi lại đủ mọi dấu chấm, `5.18.1` và `5.18.1.1.1` là hai bản khác nhau, phương pháp jailbreak cũng có thể khác nhau.
 
 ### Việc đầu tiên: bật Airplane mode
 
-Nghe hơi buồn cười nhưng đây là bước quan trọng nhất. Chỉ cần máy còn nối mạng là còn nguy cơ Amazon đẩy firmware mới xuống, vá luôn lỗ hổng, và Amazon ko cho hạ firmware. Mình đã bị một lần như vậy rồi (từ 5.18.1 lên 5.18.1.1.1).
+Nghe hơi buồn cười nhưng đây là bước quan trọng nhất. Chỉ cần máy còn nối mạng là còn nguy cơ Amazon đẩy firmware mới xuống, vá luôn lỗ hổng, và Amazon ko cho hạ firmware. Con máy này đã dính một lần rồi (từ 5.18.1 lên 5.18.1.1.1).
 
 Bật Airplane mode ngay, chỉ tắt khi đến bước jailbreak cần Wi-Fi.
 
 ### Chọn phương pháp jailbreak
 
-Cách nhanh nhất là dùng [Jailbreak Wizard](https://kindlemodding.org/jailbreak-wizard.html): nhập đời máy và firmware, nó sẽ gợi ý phương pháp. Với PW4 firmware 5.18.1.1.1, mình có 2 lựa chọn:
+Cách nhanh nhất là dùng [Jailbreak Wizard](https://kindlemodding.org/jailbreak-wizard.html): nhập đời máy và firmware, nó sẽ gợi ý phương pháp. Với PW4 firmware 5.18.1.1.1, có 2 lựa chọn:
 
 - **SpiderCat**: hỗ trợ firmware 5.16.3 đến 5.19.5, làm rất đơn giản, chỉ cần mở 1 cuốn sách. Máy chưa đăng ký Amazon vẫn làm được, và nó tự chặn update luôn.
-- **Sanctuary**: hỗ trợ đến 5.18.3, phải chờ quét cổng khoảng 20 phút. Mình để làm phương án dự phòng.
+- **Sanctuary**: hỗ trợ đến 5.18.3, phải chờ quét cổng khoảng 20 phút. Để làm phương án dự phòng.
 
 Mình chọn SpiderCat. Nếu ko hợp máy, nó chỉ hiện `abort:no-firm` rồi dừng, ko làm hỏng gì.
 
 ### Bước 1: Backup
 
-Cắm cáp vào máy tính, PW4 hiện lên như một ổ USB bình thường. Mình nén toàn bộ ổ thành 2 file zip:
+Cắm cáp vào máy tính, PW4 hiện lên như một ổ USB bình thường. Nén toàn bộ ổ thành 2 file zip:
 
 - Sách, highlight, vị trí đọc, `My Clippings.txt`
-- Từ điển (Oxford, Anh-Việt mình tự nạp)
+- Từ điển (Oxford, Anh-Việt tự nạp)
 
-Lưu vào máy tính là xong. Bước này mất vài phút nhưng giúp mình ngủ ngon hơn hẳn trong lúc làm các bước sau.
+Lưu vào máy tính là xong. Bước này mất vài phút nhưng giúp ngủ ngon hơn hẳn trong lúc làm các bước sau.
 
 ### Bước 2: Làm đầy bộ nhớ
 
@@ -49,11 +49,11 @@ cd D:\
 powershell -ExecutionPolicy Bypass -File .\Filler.ps1
 ```
 
-> `D:` là ổ Kindle của mình, máy bạn có thể là chữ khác. Phải `cd` vào ổ Kindle trước, script sẽ làm đầy ổ của thư mục hiện tại, đứng ở `C:` là nó đổ rác vào ổ C luôn đó.
+> `D:` là ổ Kindle trong ví dụ, máy bạn có thể là chữ khác. Phải `cd` vào ổ Kindle trước, script sẽ làm đầy ổ của thư mục hiện tại, đứng ở `C:` là nó đổ rác vào ổ C luôn đó.
 
-> Mình ko khuyến khích kiểu `irm https://... | iex` vì nó tải script về và chạy luôn mà bạn chưa kịp đọc.
+> Ko nên dùng kiểu `irm https://... | iex` vì nó tải script về và chạy luôn mà bạn chưa kịp đọc.
 
-Script tạo thư mục `fill_disk` chứa các file rác. Xong thì vào **Device info** kiểm tra, kindlemodding khuyên để trống **50-90 MB**. Lần đầu mình chỉ còn 20 MB, thấp hơn mức đó, nên xoá bớt 1 file 50 MB trong `fill_disk` cho về khoảng 60 MB.
+Script tạo thư mục `fill_disk` chứa các file rác. Xong thì vào **Device info** kiểm tra, kindlemodding khuyên để trống **50-90 MB**. Lần đầu chỉ còn 20 MB, thấp hơn mức đó, nên xoá bớt 1 file 50 MB trong `fill_disk` cho về khoảng 60 MB.
 
 ### Bước 3: Jailbreak với SpiderCat
 
@@ -93,11 +93,11 @@ KPM sẽ tải gói KOReader (khoảng 41 MB) rồi giải nén, cứ để nó 
 
 Đợi chút, màn hình chính có thêm cuốn **KOReader**. Bấm vào là chạy.
 
-Mặc định KOReader mở ra file browser chứ ko phải thư viện có bìa như Kindle. Mình vào thư mục sách, nhấn giữ thư mục và chọn **Set as HOME folder** để lần sau vào thẳng.
+Mặc định KOReader mở ra file browser chứ ko phải thư viện có bìa như Kindle. Vào thư mục sách, nhấn giữ thư mục và chọn **Set as HOME folder** để lần sau vào thẳng.
 
 ### Bước 6: Xử lý đống sách KFX
 
-Đây là chỗ mình mất nhiều thời gian nhất. Thư viện của mình có 36 cuốn KFX, hầu hết là sách tự gửi qua email `@kindle.com`, và KOReader ko đọc được KFX. Cách xử lý:
+Đây là chỗ tốn thời gian nhất. Thư viện có 36 cuốn KFX, hầu hết là sách tự gửi qua email `@kindle.com`, và KOReader ko đọc được KFX. Cách xử lý:
 
 - Cài [Calibre](https://calibre-ebook.com/), vào **Preferences => Plugins => Get new plugins**, cài plugin **KFX Input**.
 - Chuyển hàng loạt bằng `ebook-convert`:
@@ -111,17 +111,17 @@ Get-ChildItem -LiteralPath $kfx -Filter *.kfx | ForEach-Object {
 }
 ```
 
-Mình convert thẳng từ ổ Kindle, để nguyên các thư mục `.sdr` nằm cạnh file `.kfx`.
+Convert thẳng từ ổ Kindle, để nguyên các thư mục `.sdr` nằm cạnh file `.kfx`.
 
 Kết quả: 35/36 cuốn chuyển ngon, cuốn còn lại là sách mẫu có DRM, bỏ qua.
 
-> Cách này chỉ dùng được với sách bạn tự gửi (ko có DRM). Sách mua trên Amazon có DRM thì cứ đọc bằng reader gốc. Mình ko hướng dẫn gỡ DRM.
+> Cách này chỉ dùng được với sách bạn tự gửi (ko có DRM). Sách mua trên Amazon có DRM thì cứ đọc bằng reader gốc. Bài này ko hướng dẫn gỡ DRM.
 
-Một điểm trừ: sách convert từ KFX bị cắt thành cả nghìn file HTML nhỏ (Dư Tội có 1017 file), lần đầu mở trong KOReader mất gần 30 giây. Mấy cuốn dài mình có gộp lại còn khoảng 60 file. Sách nhiều ảnh thì resize ảnh về 1072x1448 (độ phân giải của PW4) và chuyển grayscale, cuốn truyện tranh 64 MB còn 35 MB.
+Một điểm trừ: sách convert từ KFX bị cắt thành cả nghìn file HTML nhỏ (Dư Tội có 1017 file), lần đầu mở trong KOReader mất gần 30 giây. Mấy cuốn dài đã được gộp lại còn khoảng 60 file. Sách nhiều ảnh thì resize ảnh về 1072x1448 (độ phân giải của PW4) và chuyển grayscale, cuốn truyện tranh 64 MB còn 35 MB.
 
 ### Bước 7: Cho máy chạy nhanh hơn với no-framework mode
 
-KOReader có chế độ tắt luôn giao diện Java của Amazon để giải phóng RAM. Đây là thứ làm con PW4 2018 nhanh lên rõ nhất. KPM ko tạo sẵn shortcut cho chế độ này, nên mình tạo thêm 1 file `KOReader (no framework).sh` trong thư mục `documents`:
+KOReader có chế độ tắt luôn giao diện Java của Amazon để giải phóng RAM. Đây là thứ làm con PW4 2018 nhanh lên rõ nhất. KPM ko tạo sẵn shortcut cho chế độ này, nên tạo thêm 1 file `KOReader (no framework).sh` trong thư mục `documents`:
 
 ```none
 #!/bin/sh
@@ -136,13 +136,13 @@ else
 fi
 ```
 
-Nó hiện ra như 1 cuốn sách, bấm vào là vào KOReader ở chế độ no-framework. Một vài điều mình rút ra sau khi dùng:
+Nó hiện ra như 1 cuốn sách, bấm vào là vào KOReader ở chế độ no-framework. Một vài điều rút ra sau khi dùng:
 
 - Đọc nhanh hơn thấy rõ.
-- Thoát ra thì chậm vì máy phải khởi động lại toàn bộ giao diện Amazon. Có lần màn hình trắng lâu quá, phải restart(nhấn giữ nguồn), máy lên lại bình thường, ko mất gì. Nên đọc xong mình chỉ bấm nút nguồn cho ngủ, ko thoát.
+- Thoát ra thì chậm vì máy phải khởi động lại toàn bộ giao diện Amazon. Có lần màn hình trắng lâu quá, phải restart(nhấn giữ nguồn), máy lên lại bình thường, ko mất gì. Nên đọc xong chỉ cần bấm nút nguồn cho ngủ, ko thoát.
 ![](https://raw.githubusercontent.com/wiki/heliakos/quickpanel.koplugin/images/koreader-man-hinh-trang.jpg)
 
-- Trong chế độ này mình thử kết nối Calibre qua Wi-Fi thì báo connection fail, nên khi cần gửi sách thì mở bằng KOReader thường.
+- Trong chế độ này, thử kết nối Calibre qua Wi-Fi thì báo connection fail, nên khi cần gửi sách thì mở bằng KOReader thường.
 
 ### Bước 8: Gửi sách qua Wi-Fi, khỏi cắm cáp
 
@@ -162,9 +162,9 @@ Menu mặc định của KOReader hơi nhiều tầng, nên mình viết thêm 1
 
 Repo: [heliakos/quickpanel.koplugin](https://github.com/heliakos/quickpanel.koplugin). Cài bằng cách chép thư mục vào `koreader/plugins/` rồi khởi động lại KOReader.
 
-Trong lúc viết plugin mình có 1 pha "toang" khá vui: vuốt xuống phát là màn hình trắng tinh, KOReader đứng im.
+Trong lúc viết plugin có 1 pha "toang" khá vui: vuốt xuống phát là màn hình trắng tinh, KOReader đứng im.
 
-Lý do là KOReader truyền vào plugin một biến tên `dialog` trỏ tới chính màn hình chính, plugin mình lại cũng đặt tên bảng là `dialog`, thế là "đóng bảng" thành ra đóng luôn KOReader :v. Từ đó mình test mọi thay đổi trên KOReader emulator (bản Linux chính thức, chạy dưới Xvfb ở độ phân giải PW4) trước khi chép lên máy thật. Script test cũng có trong repo.
+Lý do là KOReader truyền vào plugin một biến tên `dialog` trỏ tới chính màn hình chính, plugin lại cũng đặt tên bảng là `dialog`, thế là "đóng bảng" thành ra đóng luôn KOReader :v. Từ đó mình test mọi thay đổi trên KOReader emulator (bản Linux chính thức, chạy dưới Xvfb ở độ phân giải PW4) trước khi chép lên máy thật. Script test cũng có trong repo.
 
 ### Một số điều cần chú ý
 
