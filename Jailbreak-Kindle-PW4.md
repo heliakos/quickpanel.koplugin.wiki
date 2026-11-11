@@ -1,5 +1,4 @@
-![](https://images.viblo.asia/cb333ed6-38bd-4ff4-bec7-c9450721e10a.jpg)
-
+![](https://raw.githubusercontent.com/wiki/heliakos/quickpanel.koplugin/images/koreader-thu-vien.jpg)
 
 Kindle Paperwhite 4 của mình dùng được vài năm thì nằm im trong ngăn kéo. Lý do đơn giản: chậm. Mở sách chậm, lật trang chậm, thư viện hơn trăm cuốn thì cuộn mỏi tay. Thêm nữa là reader gốc ko đọc được EPUB, muốn đọc sách ngoài toàn phải gửi qua email cho Amazon convert.
 
@@ -66,7 +65,7 @@ Rút cáp, pin trên 50%, rồi:
 
 Màn hình sẽ trắng một lúc, chữ chạy dọc màn hình, có thể hiện vài popup "Application error" (kệ nó). Xong thì máy hiện "Restarting Kindle" và tự khởi động lại. Nhập mật khẩu, màn hình chính có thêm 1 cuốn **JAILBROKEN** là thành công.
 
-![](https://images.viblo.asia/f1a83c3c-c4e8-4d74-b483-46abe14a4e76.jpg)
+![](https://raw.githubusercontent.com/wiki/heliakos/quickpanel.koplugin/images/kindle-jailbroken-home.jpg)
 
 Ngon lành!
 
@@ -90,8 +89,7 @@ Bản jailbreak bây giờ dùng **KPM** (package manager) thay cho KUAL đã l�
 
 KPM sẽ tải gói KOReader (khoảng 41 MB) rồi giải nén, cứ để nó chạy:
 
-![](https://images.viblo.asia/c6526a03-a745-43cd-8655-cb845fd48edd.jpg)
-
+![](https://raw.githubusercontent.com/wiki/heliakos/quickpanel.koplugin/images/kpm-install-koreader.jpg)
 
 Đợi chút, màn hình chính có thêm cuốn **KOReader**. Bấm vào là chạy.
 
@@ -142,7 +140,7 @@ Nó hiện ra như 1 cuốn sách, bấm vào là vào KOReader ở chế độ 
 
 - Đọc nhanh hơn thấy rõ.
 - Thoát ra thì chậm vì máy phải khởi động lại toàn bộ giao diện Amazon. Có lần màn hình trắng lâu quá, phải restart(nhấn giữ nguồn), máy lên lại bình thường, ko mất gì. Nên đọc xong mình chỉ bấm nút nguồn cho ngủ, ko thoát.
-![](https://images.viblo.asia/ab224c16-592b-45c8-ba64-4d9c4b4cea6c.jpg)
+![](https://raw.githubusercontent.com/wiki/heliakos/quickpanel.koplugin/images/koreader-man-hinh-trang.jpg)
 
 - Trong chế độ này mình thử kết nối Calibre qua Wi-Fi thì báo connection fail, nên khi cần gửi sách thì mở bằng KOReader thường.
 
@@ -165,8 +163,6 @@ Menu mặc định của KOReader hơi nhiều tầng, nên mình viết thêm 1
 Repo: [heliakos/quickpanel.koplugin](https://github.com/heliakos/quickpanel.koplugin). Cài bằng cách chép thư mục vào `koreader/plugins/` rồi khởi động lại KOReader.
 
 Trong lúc viết plugin mình có 1 pha "toang" khá vui: vuốt xuống phát là màn hình trắng tinh, KOReader đứng im.
-
-![](koreader-man-hinh-trang.jpg)
 
 Lý do là KOReader truyền vào plugin một biến tên `dialog` trỏ tới chính màn hình chính, plugin mình lại cũng đặt tên bảng là `dialog`, thế là "đóng bảng" thành ra đóng luôn KOReader :v. Từ đó mình test mọi thay đổi trên KOReader emulator (bản Linux chính thức, chạy dưới Xvfb ở độ phân giải PW4) trước khi chép lên máy thật. Script test cũng có trong repo.
 
@@ -193,5 +189,3 @@ Hi vọng bài viết này hữu ích với bạn đọc. Thanks for reading and
 - [Kindle-Filler-Disk](https://github.com/bastianmarin/Kindle-Filler-Disk)
 - [KOReader](https://github.com/koreader/koreader)
 - [quickpanel.koplugin](https://github.com/heliakos/quickpanel.koplugin)
-
-[Kindle](https://viblo.asia/tags/kindle) [KOReader](https://viblo.asia/tags/koreader) [Jailbreak](https://viblo.asia/tags/jailbreak)
